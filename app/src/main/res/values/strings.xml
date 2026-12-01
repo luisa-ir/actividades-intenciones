@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Actividades e Intenciones</string>
+    <string name="titulo_main">Menú de Actividades</string>
+
+    <string name="btn_segunda">Abrir Segunda Actividad</string>
+    <string name="btn_condiciones">Verificar Condiciones</string>
+    <string name="btn_acerca_de">Acerca de...</string>
+    <string name="btn_edicion_lugar">Edición de Lugar</string>
+    <string name="btn_vista_lugar">Vista de Lugar</string>
+    <string name="btn_salir">Salir</string>
+    <string name="hint_nombre">Ingresa tu nombre</string>
+    <string name="hint_mensaje">Escribe un mensaje</string>
+    <string name="resultado_pendiente">Resultado de condiciones: Pendiente</string>
+
+    <!-- Menu -->
+    <string name="action_settings">Configuración</string>
+    <string name="acerca_de">Acerca de...</string>
+    <string name="menu_buscar">Buscar</string>
+
+    <!-- Condiciones -->
+    <string name="aceptar">Aceptar</string>
+    <string name="rechazar">Rechazar</string>
+
+    <!-- Edicion y Vista lugar -->
+    <string name="lbl_tipo">Tipo: Restaurante</string>
+    <string name="hint_direccion">Dirección</string>
+    <string name="hint_telefono">Teléfono</string>
+    <string name="hint_url">URL</string>
+    <string name="hint_comentario">Comentario</string>
+    <string name="btn_guardar">Volver</string>
+</resources>
